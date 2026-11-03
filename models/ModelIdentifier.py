@@ -14,6 +14,7 @@ class ModelIdentifier(str, Enum):
     QWEN2_14B = 'qwen2_14b'
     QWEN2_32B = 'qwen2_32b'
     QWEN2_72B = 'qwen2_72b'
+    QWEN3_8B = 'qwen3_8b'
     GEMMA2_2B = 'gemma2_2b'
     GEMMA2_9B = 'gemma2_9b'
     GEMMA2_27B = 'gemma2_27b'

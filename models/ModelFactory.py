@@ -17,6 +17,7 @@ from models.qwen25.Qwen25_32b import Qwen25_32b
 from models.qwen25.Qwen25_3b import Qwen25_3b
 from models.qwen25.Qwen25_72b import Qwen25_72b
 from models.qwen25.Qwen25_7b import Qwen25_7b
+from models.qwen3.Qwen3_8b import Qwen3_8b
 
 
 class ModelFactory:
@@ -56,6 +57,9 @@ class ModelFactory:
         elif identifier == ModelIdentifier.QWEN2_72B:
             model = Qwen25_72b(model_config.precision, model_config.hugging_face_token,
                                model_config.store_model_disk_path)
+        elif identifier == ModelIdentifier.QWEN3_8B:
+            model = Qwen3_8b(model_config.precision, model_config.hugging_face_token,
+                             model_config.store_model_disk_path)
 
         # GEMMA-family
         elif identifier == ModelIdentifier.GEMMA2_2B:
